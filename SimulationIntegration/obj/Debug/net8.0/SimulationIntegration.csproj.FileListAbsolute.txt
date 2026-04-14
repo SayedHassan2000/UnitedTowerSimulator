@@ -1,0 +1,14 @@
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\bin\Debug\net8.0\SimulationIntegration.deps.json
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\bin\Debug\net8.0\SimulationIntegration.dll
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\bin\Debug\net8.0\SimulationIntegration.pdb
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\bin\Debug\net8.0\LockheedMartin.Prepar3D.SimConnect.dll
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\SimulationIntegration.csproj.AssemblyReference.cache
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\SimulationIntegration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\SimulationIntegration.AssemblyInfoInputs.cache
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\SimulationIntegration.AssemblyInfo.cs
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\SimulationIntegration.csproj.CoreCompileInputs.cache
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\Simulati.92A3FC3D.Up2Date
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\SimulationIntegration.dll
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\refint\SimulationIntegration.dll
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\SimulationIntegration.pdb
+C:\Projects\Demos\UnitedTowerSimulator\SimulationIntegration\obj\Debug\net8.0\ref\SimulationIntegration.dll

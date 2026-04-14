@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Demos\\UnitedTowerSimulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|c:\\projects\\demos\\unitedtowersimulator\\simulationintegration\\isimulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|solutionrelative:simulationintegration\\isimulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66232DE3-DE66-48FD-ABA2-810D7CBD5ECD}|UnitedTowerSimulator\\UnitedTowerSimulator.csproj|c:\\projects\\demos\\unitedtowersimulator\\unitedtowersimulator\\controllers\\towersimulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66232DE3-DE66-48FD-ABA2-810D7CBD5ECD}|UnitedTowerSimulator\\UnitedTowerSimulator.csproj|solutionrelative:unitedtowersimulator\\controllers\\towersimulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66232DE3-DE66-48FD-ABA2-810D7CBD5ECD}|UnitedTowerSimulator\\UnitedTowerSimulator.csproj|c:\\projects\\demos\\unitedtowersimulator\\unitedtowersimulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66232DE3-DE66-48FD-ABA2-810D7CBD5ECD}|UnitedTowerSimulator\\UnitedTowerSimulator.csproj|solutionrelative:unitedtowersimulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|c:\\projects\\demos\\unitedtowersimulator\\simulationintegration\\simulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|solutionrelative:simulationintegration\\simulationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|c:\\projects\\demos\\unitedtowersimulator\\simulationintegration\\simulationutilites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|solutionrelative:simulationintegration\\simulationutilites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|c:\\projects\\demos\\unitedtowersimulator\\simulationintegration\\simulationintegration.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6763BD80-1F97-4D30-BA1A-BD39AB9CAADF}|SimulationIntegration\\SimulationIntegration.csproj|solutionrelative:simulationintegration\\simulationintegration.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0D502BD-AEE0-4237-B957-01DCC0A50FBC}|Infrastructure\\Infrastructure.csproj|c:\\projects\\demos\\unitedtowersimulator\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F0D502BD-AEE0-4237-B957-01DCC0A50FBC}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0B3B21-3D89-4A24-B228-7613CF29A492}|Domain\\Domain.csproj|c:\\projects\\demos\\unitedtowersimulator\\domain\\entities\\formationmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0B3B21-3D89-4A24-B228-7613CF29A492}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\formationmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0B3B21-3D89-4A24-B228-7613CF29A492}|Domain\\Domain.csproj|c:\\projects\\demos\\unitedtowersimulator\\domain\\entities\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0B3B21-3D89-4A24-B228-7613CF29A492}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0B3B21-3D89-4A24-B228-7613CF29A492}|Domain\\Domain.csproj|c:\\projects\\demos\\unitedtowersimulator\\domain\\entities\\aiobjecttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE0B3B21-3D89-4A24-B228-7613CF29A492}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\aiobjecttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\UnitedTowerSimulator\\Program.cs",
+              "RelativeDocumentMoniker": "UnitedTowerSimulator\\Program.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\UnitedTowerSimulator\\Program.cs",
+              "RelativeToolTip": "UnitedTowerSimulator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:00:26.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TowerSimulationController.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\UnitedTowerSimulator\\Controllers\\TowerSimulationController.cs",
+              "RelativeDocumentMoniker": "UnitedTowerSimulator\\Controllers\\TowerSimulationController.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\UnitedTowerSimulator\\Controllers\\TowerSimulationController.cs",
+              "RelativeToolTip": "UnitedTowerSimulator\\Controllers\\TowerSimulationController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwEoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:58:11.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SimulationUtilites.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\SimulationUtilites.cs",
+              "RelativeDocumentMoniker": "SimulationIntegration\\SimulationUtilites.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\SimulationUtilites.cs",
+              "RelativeToolTip": "SimulationIntegration\\SimulationUtilites.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:56:22.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SimulationIntegration",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\SimulationIntegration.csproj",
+              "RelativeDocumentMoniker": "SimulationIntegration\\SimulationIntegration.csproj",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\SimulationIntegration.csproj",
+              "RelativeToolTip": "SimulationIntegration\\SimulationIntegration.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T11:48:14.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimulationService.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\SimulationService.cs",
+              "RelativeDocumentMoniker": "SimulationIntegration\\SimulationService.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\SimulationService.cs",
+              "RelativeToolTip": "SimulationIntegration\\SimulationService.cs",
+              "ViewState": "AgIAAF0BAAAAAAAAAAAuwHABAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:50:35.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ISimulationService.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\ISimulationService.cs",
+              "RelativeDocumentMoniker": "SimulationIntegration\\ISimulationService.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\SimulationIntegration\\ISimulationService.cs",
+              "RelativeToolTip": "SimulationIntegration\\ISimulationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:48:45.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Infrastructure",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T11:45:02.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormationMember.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Domain\\Entities\\FormationMember.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\FormationMember.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Domain\\Entities\\FormationMember.cs",
+              "RelativeToolTip": "Domain\\Entities\\FormationMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:44:31.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Aircraft.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Domain\\Entities\\Aircraft.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Aircraft.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Domain\\Entities\\Aircraft.cs",
+              "RelativeToolTip": "Domain\\Entities\\Aircraft.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:44:29.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AiObjectType.cs",
+              "DocumentMoniker": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Domain\\Entities\\AiObjectType.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\AiObjectType.cs",
+              "ToolTip": "C:\\Projects\\Demos\\UnitedTowerSimulator\\Domain\\Entities\\AiObjectType.cs",
+              "RelativeToolTip": "Domain\\Entities\\AiObjectType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:44:09.699Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

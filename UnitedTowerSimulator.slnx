@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="SimulationIntegration/SimulationIntegration.csproj" />
+  <Project Path="UnitedTowerSimulator/UnitedTowerSimulator.csproj" />
+</Solution>

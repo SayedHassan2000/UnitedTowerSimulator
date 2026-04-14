@@ -1,0 +1,72 @@
+[
+  {
+    "ContainingType": "UnitedTowerSimulator.Controllers.TowerSimulatorController",
+    "Method": "Connect",
+    "RelativePath": "api/TowerSimulator/connect",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "UnitedTowerSimulator.Controllers.TowerSimulatorController",
+    "Method": "CreateAIAircraft",
+    "RelativePath": "api/TowerSimulator/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CreateAIAircraftRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "AIAircraftResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 503
+      }
+    ]
+  },
+  {
+    "ContainingType": "UnitedTowerSimulator.Controllers.TowerSimulatorController",
+    "Method": "Disconnect",
+    "RelativePath": "api/TowerSimulator/disconnect",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "UnitedTowerSimulator.Controllers.TowerSimulatorController",
+    "Method": "GetStatus",
+    "RelativePath": "api/TowerSimulator/status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
